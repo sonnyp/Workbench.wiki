@@ -1,28 +1,3 @@
-# Portals
-
-* [ ] `access_camera` / `is_camera_present`
-* [ ] ~`add_notification` / `remove_notification`~ possibly duplicate with `Gio.Notification`
-* [ ] `compose_email`
-* [ ] `create_remote_desktop_session`
-* [ ] `create_screencast_session`
-* [ ] `get_user_information`
-* [ ] `location_monitor`
-* [ ] `open_directory`
-* [ ] `open_file`
-* [ ] `open_uri`
-* [ ] `pick_color`
-* [ ] `prepare_print` / `print_file`
-* [ ] ~`request_background`~
-* [ ] `save_file` / `save_files`
-* [ ] `session_inhibit` / `session_uninhibit`
-* [ ] `session_monitor`
-* [ ] `set_background_status`
-* [ ] `set_wallpaper`
-* [ ] ~`spawn`~
-* [ ] `take_screenshot`
-* [ ] `trash_file`
-* [ ] ~`update_install` / `update_monitor`~
-
 # WebKitGTK
 
 * [ ] WebView
@@ -105,6 +80,31 @@
 * [ ] `UriLauncher`
 * [ ] `Video`
 * [x] `Window`
+
+# libportal
+
+* [ ] `access_camera` / `is_camera_present`
+* [ ] ~`add_notification` / `remove_notification`~ possibly duplicate with `Gio.Notification`
+* [ ] `compose_email`
+* [ ] `create_remote_desktop_session`
+* [ ] `create_screencast_session`
+* [ ] `get_user_information`
+* [ ] `location_monitor`
+* [ ] `open_directory`
+* [ ] `open_file`
+* [ ] `open_uri`
+* [ ] `pick_color`
+* [ ] `prepare_print` / `print_file`
+* [ ] ~`request_background`~
+* [ ] `save_file` / `save_files`
+* [ ] `session_inhibit` / `session_uninhibit`
+* [ ] `session_monitor`
+* [ ] `set_background_status`
+* [ ] `set_wallpaper`
+* [ ] ~`spawn`~
+* [ ] `take_screenshot`
+* [ ] `trash_file`
+* [ ] ~`update_install` / `update_monitor`~
 
 # GLib
 
