@@ -13,15 +13,15 @@
 * [ ] `Avatar` https://github.com/sonnyp/Workbench/pull/197
 * [ ] `Banner`
 * [ ] ~`ButtonContent`~ after https://github.com/sonnyp/Workbench/pull/198
-* [ ] `Carousel`
+* [ ] `Carousel` (will be deprecated eventually) 
 * [ ] `Clamp`
-* [ ] `Flap`
+* [ ] `Flap` (will be deprecated eventually) 
 * [ ] `HeaderBar`
-* [ ] `Leaflet`
+* [ ] `Leaflet` (will be deprecated eventually) 
 * [ ] ~`MessageDialog`~ not supported by Blueprint [yet](https://gitlab.gnome.org/jwestman/blueprint-compiler/-/issues/67)
 * [ ] `PreferencesWindow`
 * [ ] `SplitButton`
-* [ ] `Squeezer`
+* [ ] `Squeezer` (will be deprecated eventually) 
 * [ ] `StatusPage`
 * [ ] `TabView` / `TabBar`
 * [x] `Toast` / `ToastOverlay`
