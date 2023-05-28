@@ -15,7 +15,6 @@
 * [ ] `ButtonContent` https://github.com/sonnyp/Workbench/issues/286
 * [ ] `Clamp` https://github.com/sonnyp/Workbench/issues/287
 * [ ] `HeaderBar` https://github.com/sonnyp/Workbench/pull/260
-* [ ] `Leaflet`~ (will be deprecated eventually) 
 * [x] `MessageDialog` https://github.com/sonnyp/Workbench/pull/211
 * [ ] `PreferencesWindow https://github.com/sonnyp/Workbench/issues/288
 * [ ] `SplitButton` https://github.com/sonnyp/Workbench/issues/289
@@ -29,6 +28,7 @@ Deprecated (or soon)
 - ~`Carousel`~
 - ~`Squeezer`~
 - ~`Flap`~
+- ~ `Leaflet`
 
 # GTK
 
