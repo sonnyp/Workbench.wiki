@@ -65,7 +65,7 @@ Deprecated (or soon)
 * [ ] `MenuButton`
 * [ ] `Overlay`
 * [ ] `Picture`
-* [ ] `Popover`
+* [ ] `Popover` https://github.com/sonnyp/Workbench/pull/249
 * [ ] `ProgressBar`
 * [ ] `Revealer`
 * [ ] `Scale` / `ScaleButton`
