@@ -1,31 +1,34 @@
 # WebKitGTK
 
-* [ ] WebView
+* [x] WebView https://github.com/sonnyp/Workbench/issues/276
 
 # GtkSoureView
 
-* [ ] SourceView
+* [ ] SourceView 
 
 # Libadwaita
 
-* [ ] `AboutWindow`
-* [ ] `Animation`
-* [ ] `Avatar` https://github.com/sonnyp/Workbench/pull/197
-* [ ] `Banner`
-* [ ] ~`ButtonContent`~ after https://github.com/sonnyp/Workbench/pull/198
-* [ ] `Carousel` (will be deprecated eventually) 
-* [ ] `Clamp`
-* [ ] `Flap` (will be deprecated eventually) 
-* [ ] `HeaderBar`
-* [ ] `Leaflet` (will be deprecated eventually) 
-* [ ] ~`MessageDialog`~ not supported by Blueprint [yet](https://gitlab.gnome.org/jwestman/blueprint-compiler/-/issues/67)
-* [ ] `PreferencesWindow`
-* [ ] `SplitButton`
-* [ ] `Squeezer` (will be deprecated eventually) 
-* [ ] `StatusPage`
-* [ ] `TabView` / `TabBar`
+* [ ] `AboutWindow` https://github.com/sonnyp/Workbench/issues/283
+* [ ] `Animation` https://github.com/sonnyp/Workbench/issues/284
+* [x] `Avatar` https://github.com/sonnyp/Workbench/pull/197
+* [ ] `Banner` https://github.com/sonnyp/Workbench/issues/285
+* [ ] `ButtonContent` https://github.com/sonnyp/Workbench/issues/286
+* [ ] `Clamp` https://github.com/sonnyp/Workbench/issues/287
+* [ ] `HeaderBar` https://github.com/sonnyp/Workbench/pull/260
+* [ ] `Leaflet`~ (will be deprecated eventually) 
+* [x] `MessageDialog` https://github.com/sonnyp/Workbench/pull/211
+* [ ] `PreferencesWindow https://github.com/sonnyp/Workbench/issues/288
+* [ ] `SplitButton` https://github.com/sonnyp/Workbench/issues/289
+* [ ] `StatusPage` https://github.com/sonnyp/Workbench/issues/290
+* [ ] `TabView` / `TabBar` / `TabOverView` https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/class.TabView.html
 * [x] `Toast` / `ToastOverlay`
-* [ ] `ViewSwitcher`
+* [x] `ViewSwitcher` https://github.com/sonnyp/Workbench/pull/236
+
+Deprecated (or soon)
+
+- ~`Carousel`~
+- ~`Squeezer`~
+- ~`Flap`~
 
 # GTK
 
