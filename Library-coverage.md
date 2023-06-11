@@ -8,27 +8,28 @@
 
 # Libadwaita
 
-* [ ] `AboutWindow` https://github.com/sonnyp/Workbench/issues/283
-* [ ] `Animation` https://github.com/sonnyp/Workbench/issues/284
+* [x] `AboutWindow` https://github.com/sonnyp/Workbench/issues/283
+* [x] `Animation` https://github.com/sonnyp/Workbench/issues/284
 * [x] `Avatar` https://github.com/sonnyp/Workbench/pull/197
-* [ ] `Banner` https://github.com/sonnyp/Workbench/issues/285
-* [ ] `ButtonContent` https://github.com/sonnyp/Workbench/issues/286
-* [ ] `Clamp` https://github.com/sonnyp/Workbench/issues/287
-* [ ] `HeaderBar` https://github.com/sonnyp/Workbench/pull/260
+* [x] `Banner` https://github.com/sonnyp/Workbench/issues/285
+* [x] `ButtonContent` https://github.com/sonnyp/Workbench/issues/286
+* [x] `Clamp` https://github.com/sonnyp/Workbench/issues/287
+* [x] `HeaderBar` https://github.com/sonnyp/Workbench/pull/260
 * [x] `MessageDialog` https://github.com/sonnyp/Workbench/pull/211
-* [ ] `PreferencesWindow https://github.com/sonnyp/Workbench/issues/288
-* [ ] `SplitButton` https://github.com/sonnyp/Workbench/issues/289
-* [ ] `StatusPage` https://github.com/sonnyp/Workbench/issues/290
-* [ ] `TabView` / `TabBar` / `TabOverView` https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/class.TabView.html
+* [x] `PreferencesWindow https://github.com/sonnyp/Workbench/issues/288
+* [x] `SplitButton` https://github.com/sonnyp/Workbench/issues/289
+* [x] `StatusPage` https://github.com/sonnyp/Workbench/issues/290
+* [x] `TabView` / `TabBar` / `TabOverView` https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/class.TabView.html
 * [x] `Toast` / `ToastOverlay`
 * [x] `ViewSwitcher` https://github.com/sonnyp/Workbench/pull/236
+* [ ] `Carousel`
 
 Deprecated (or soon)
 
-- ~`Carousel`~
+
 - ~`Squeezer`~
 - ~`Flap`~
-- ~ `Leaflet`
+- ~ `Leaflet`~
 
 # GTK
 
