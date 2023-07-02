@@ -22,7 +22,7 @@
 * [x] `TabView` / `TabBar` / `TabOverView` https://gnome.pages.gitlab.gnome.org/libadwaita/doc/main/class.TabView.html
 * [x] `Toast` / `ToastOverlay`
 * [x] `ViewSwitcher` https://github.com/sonnyp/Workbench/pull/236
-* [ ] `Carousel`
+* [x] `Carousel`
 
 Deprecated (or soon)
 
@@ -38,17 +38,17 @@ Deprecated (or soon)
 * [x] `Button` https://github.com/sonnyp/Workbench/pull/198
 * [x] `Calendar`
 * [ ] `CenterBox`
-* [ ] `CheckButton`
-* [ ] `ColorDialog` / `ColorDialogButton`
-* [ ] `DropDown`
-* [ ] ~`EditableLabel`~
+* [x] `CheckButton`
+* [x] `ColorDialog` / `ColorDialogButton`
+* [x] `DropDown`
+* [ ] `EditableLabel`
 * [ ] `EmojiChooser`
-* [ ] `Entry` / `PasswordEntry` / `SearchEntry`
-* [ ] `Expander`
+* [x] `Entry` / `PasswordEntry` / `SearchEntry`
+* [ ] ~`Expander`~
 * [ ] `FileDialog`
 * [ ] `FlowBox`
-* [ ] `FontDialog` / `FontDialogButton` https://github.com/sonnyp/Workbench/pull/244
-* [ ] `Grid` 
+* [x] `FontDialog` / `FontDialogButton` https://github.com/sonnyp/Workbench/pull/244
+* [x] `Grid` 
 * [ ] `Image`
 * [ ] ~`Inscription`~
 * [ ] `Label`
