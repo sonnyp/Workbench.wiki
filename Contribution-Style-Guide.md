@@ -1,5 +1,14 @@
 # User Interface
 
+### General Principles
+
+* Follow the [GNOME HIG Writing Style](https://developer.gnome.org/hig/guidelines/writing-style.html)
+* Use Adwaita's [Style Classes](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/1-latest/style-classes.html)
+* Mark user-visible strings as translatable (e.g. `_("Example")`)
+* Prefer high-level widgets like `Adw.StatusPage` and `Gtk.Stack`
+* Prefer properties like `Gtk.Box:spacing` to `Gtk.Widget:margin-top` for layout
+* Avoid hard-coded height and width, except for e.g. images with fixed geometry
+
 ## CSS
 
 ### General Principles
@@ -7,28 +16,38 @@
 * Use Adwaita's [Named Colors](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/1-latest/named-colors.html)
 * Use Adwaita's [Style Classes](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/1-latest/style-classes.html)
 
-### General Formatting
+### Formatting
 
 * Use 2-space indentation for all elements
+* Use one space between colon and values (e.g. `property-name: value;`)
+* Use double-quotes for strings (e.g. `"quoted"`)
 
 ## Blueprint
 
-### General Formatting
+### Formatting
 
 * Use 2-space indentation for all elements
+* Use one space between colon and values (e.g. `property-name: value;`)
+* Use double-quotes for strings (e.g. `"quoted"`)
+* Mark user-visible strings as translatable (e.g. `_("Example")`)
 
 ### Child Widgets
 
-```
+```js
 // OK
-child: Box {
-
+Parent {
+  child: Box {
+    property-name: value;
+  };
 }
 
 // NOT OK
-child:
-  Box {
-  }
+Parent {
+  child:
+    Box {
+      property-name: value;
+    };
+}
 ```
 
 ## GtkBuilder XML
@@ -37,8 +56,9 @@ Prefer [Blueprint](#blueprint) when possible.
 
 ### General Formatting
 
-* Place all tags on their own line, except elements with single-line values like `<property>`
 * Use 2-space indentation for all elements
+* Use double-quotes for attributes (e.g. `<foo bar="baz">`)
+* Place all tags on their own line, except elements with single-line values like `<property>`
 
 
 # Programming
@@ -47,7 +67,7 @@ Prefer [Blueprint](#blueprint) when possible.
 
 ### General Principles
 
-* Prefer `async`/`await` whenever possible
+* Prefer `async`/`await`
 * Use ESModules for imports
 
 ### General Formatting
