@@ -69,12 +69,14 @@ Prefer [Blueprint](#blueprint) when possible.
 
 * Prefer `async`/`await`
 * Use ESModules for imports
+* Do not use `async` signal handlers, instead use `myFunction().catch(logError)`
+* camelCase for functions for example `function openFile`
+* snake_case for variables/constants for example `const button_ok`
+* Use named functions except for inline callbacks where you should use anonymous functions
 
 ### General Formatting
 
 * Use 2-space indentation for all elements
-* camelCase for functions for example `function openFile`
-* snake_case for variables/constants for example `const button_ok`
 
 ## Vala
 
