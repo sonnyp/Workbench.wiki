@@ -73,6 +73,8 @@ Prefer [Blueprint](#blueprint) when possible.
 ### General Formatting
 
 * Use 2-space indentation for all elements
+* camelCase for functions for example `function openFile`
+* snake_case for variables/constants for example `const button_ok`
 
 ## Vala
 
