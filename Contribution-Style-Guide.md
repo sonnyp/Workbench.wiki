@@ -8,6 +8,7 @@
 * Prefer high-level widgets like `Adw.StatusPage` and `Gtk.Stack`
 * Prefer properties like `Gtk.Box:spacing` to `Gtk.Widget:margin-top` for layout
 * Avoid hard-coded height and width, except for e.g. images with fixed geometry
+* Prefer HIG terms (Radio Groups, Checkboxes) over technical ones (Checkbuttons)
 
 ## CSS
 
