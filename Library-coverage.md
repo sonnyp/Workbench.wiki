@@ -4,7 +4,7 @@
 
 # GtkSoureView
 
-* [ ] SourceView 
+* [ ] SourceView https://github.com/sonnyp/Workbench/issues/383
 
 # Libadwaita
 
@@ -37,23 +37,23 @@ Deprecated (or soon)
 * [x] `Box`
 * [x] `Button` https://github.com/sonnyp/Workbench/pull/198
 * [x] `Calendar`
-* [ ] `CenterBox`
+* [ ] `CenterBox` https://github.com/sonnyp/Workbench/issues/367
 * [x] `CheckButton`
 * [x] `ColorDialog` / `ColorDialogButton`
 * [x] `DropDown`
-* [ ] `EditableLabel`
-* [ ] `EmojiChooser`
+* [ ] `EditableLabel` https://github.com/sonnyp/Workbench/issues/384
+* [ ] `EmojiChooser` https://github.com/sonnyp/Workbench/issues/380
 * [x] `Entry` / `PasswordEntry` / `SearchEntry`
-* [ ] ~`Expander`~
-* [ ] `FileDialog`
-* [ ] `FlowBox`
+* [ ] ~`Expander`~ old pattern
+* [ ] `FileDialog` https://github.com/sonnyp/Workbench/issues/382
+* [ ] `FlowBox` https://github.com/sonnyp/Workbench/issues/381
 * [x] `FontDialog` / `FontDialogButton` https://github.com/sonnyp/Workbench/pull/244
 * [x] `Grid` 
-* [ ] `Image`
+* [ ] `Image` https://github.com/sonnyp/Workbench/issues/415
 * [ ] ~`Inscription`~
-* [ ] `Label`
-* [ ] `LevelBar`
-* [ ] `LinkButton`
+* [ ] `Label` https://github.com/sonnyp/Workbench/issues/385
+* [x] `LevelBar` 
+* [ ] `LinkButton` https://github.com/sonnyp/Workbench/issues/416
 * [ ] List Box
   * [ ] `GtkListBox`
   * [ ] `GtkListBoxRow`
@@ -63,26 +63,26 @@ Deprecated (or soon)
   * [ ] `AdwPasswordEntryRow`
   * [ ] `AdwEntryRow`
   * [ ] `AdwComboRow`
-* [ ] `MenuButton`
-* [ ] `Overlay`
-* [ ] `Picture`
-* [ ] `Popover` https://github.com/sonnyp/Workbench/pull/249
-* [ ] `ProgressBar`
-* [ ] `Revealer`
-* [ ] `Scale` / `ScaleButton`
-* [ ] `ScrolledWindow`
-* [ ] `SearchBar`
-* [ ] `Separator`
-* [ ] `SpinButton`
-* [ ] `GtkSpinner` https://github.com/sonnyp/Workbench/pull/199
-* [ ] `Stack`
-* [ ] `StackSidebar`
+* [ ] `MenuButton` https://github.com/sonnyp/Workbench/issues/417
+* [x] `Overlay`
+* [x] `Picture`
+* [x] `Popover` https://github.com/sonnyp/Workbench/pull/249
+* [x] `ProgressBar`
+* [x] `Revealer`
+* [ ] `Scale` / `ScaleButton` https://github.com/sonnyp/Workbench/issues/418
+* [ ] `ScrolledWindow` https://github.com/sonnyp/Workbench/issues/419
+* [x] `SearchBar` https://github.com/sonnyp/Workbench/issues/338
+* [ ] `Separator` https://github.com/sonnyp/Workbench/issues/420
+* [x] `SpinButton` 
+* [x] `GtkSpinner` https://github.com/sonnyp/Workbench/pull/199
+* [x] `Stack` 
+* [ ] `StackSidebar` https://github.com/sonnyp/Workbench/issues/421
 * [x] `Switch` https://github.com/sonnyp/Workbench/pull/195
-* [ ] `Text`
-* [ ] `ToggleButton`
-* [ ] `Tooltip`
-* [ ] `UriLauncher`
-* [ ] `Video`
+* [ ] ~ `Text` ~
+* [x] `ToggleButton`
+* [ ] `Tooltip` https://github.com/sonnyp/Workbench/issues/422
+* [ ] `UriLauncher` https://github.com/sonnyp/Workbench/issues/390
+* [x] `Video`
 * [x] `Window`
 
 # libportal
