@@ -76,7 +76,7 @@ Deprecated (or soon)
 * [x] `SpinButton` 
 * [x] `GtkSpinner` https://github.com/sonnyp/Workbench/pull/199
 * [x] `Stack` 
-* [ ] `StackSidebar` https://github.com/sonnyp/Workbench/issues/421
+* [ ] `StackSidebar` (partof `Stack`)
 * [x] `Switch` https://github.com/sonnyp/Workbench/pull/195
 * [ ] ~ `Text` ~
 * [x] `ToggleButton`
