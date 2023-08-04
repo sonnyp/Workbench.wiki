@@ -51,16 +51,6 @@ Parent {
 }
 ```
 
-## GtkBuilder XML
-
-Prefer [Blueprint](#blueprint) when possible.
-
-### General Formatting
-
-* Use 2-space indentation for all elements
-* Use double-quotes for attributes (e.g. `<foo bar="baz">`)
-* Place all tags on their own line, except elements with single-line values like `<property>`
-
 # Programming
 
 Use properties (eg `widget.sensitive`) over methods (eg `widget.set_sensitive`)
