@@ -29,7 +29,7 @@ Deprecated (or soon)
 
 - ~`Squeezer`~
 - ~`Flap`~
-- ~ `Leaflet`~
+- ~`Leaflet`~
 
 # GTK
 
@@ -41,19 +41,19 @@ Deprecated (or soon)
 * [x] `CheckButton`
 * [x] `ColorDialog` / `ColorDialogButton`
 * [x] `DropDown`
-* [ ] `EditableLabel` https://github.com/sonnyp/Workbench/issues/384
-* [ ] `EmojiChooser` https://github.com/sonnyp/Workbench/issues/380
+* [x] `EditableLabel` https://github.com/sonnyp/Workbench/issues/384
+* [x] `EmojiChooser` https://github.com/sonnyp/Workbench/issues/380
 * [x] `Entry` / `PasswordEntry` / `SearchEntry`
 * [ ] ~`Expander`~ old pattern
 * [ ] `FileDialog` https://github.com/sonnyp/Workbench/issues/382
-* [ ] `FlowBox` https://github.com/sonnyp/Workbench/issues/381
+* [x] `FlowBox` https://github.com/sonnyp/Workbench/issues/381
 * [x] `FontDialog` / `FontDialogButton` https://github.com/sonnyp/Workbench/pull/244
 * [x] `Grid` 
 * [ ] `Image` https://github.com/sonnyp/Workbench/issues/415
 * [ ] ~`Inscription`~
-* [ ] `Label` https://github.com/sonnyp/Workbench/issues/385
+* [x] `Label` https://github.com/sonnyp/Workbench/issues/385
 * [x] `LevelBar` 
-* [ ] `LinkButton` https://github.com/sonnyp/Workbench/issues/416
+* [x] `LinkButton` https://github.com/sonnyp/Workbench/issues/416
 * [ ] List Box
   * [ ] `GtkListBox`
   * [ ] `GtkListBoxRow`
@@ -63,24 +63,24 @@ Deprecated (or soon)
   * [ ] `AdwPasswordEntryRow`
   * [ ] `AdwEntryRow`
   * [ ] `AdwComboRow`
-* [ ] `MenuButton` https://github.com/sonnyp/Workbench/issues/417
+* [x] `MenuButton` https://github.com/sonnyp/Workbench/issues/417
 * [x] `Overlay`
 * [x] `Picture`
 * [x] `Popover` https://github.com/sonnyp/Workbench/pull/249
 * [x] `ProgressBar`
 * [x] `Revealer`
-* [ ] `Scale` / `ScaleButton` https://github.com/sonnyp/Workbench/issues/418
+* [x] `Scale` / `ScaleButton` https://github.com/sonnyp/Workbench/issues/418
 * [ ] `ScrolledWindow` https://github.com/sonnyp/Workbench/issues/419
 * [x] `SearchBar` https://github.com/sonnyp/Workbench/issues/338
-* [ ] `Separator` https://github.com/sonnyp/Workbench/issues/420
+* [x] `Separator` https://github.com/sonnyp/Workbench/issues/420
 * [x] `SpinButton` 
 * [x] `GtkSpinner` https://github.com/sonnyp/Workbench/pull/199
 * [x] `Stack` 
-* [ ] `StackSidebar` (partof `Stack`)
+* [x] `StackSidebar` (part of `Stack`)
 * [x] `Switch` https://github.com/sonnyp/Workbench/pull/195
-* [ ] ~ `Text` ~
+* [ ] ~`Text`~
 * [x] `ToggleButton`
-* [ ] `Tooltip` https://github.com/sonnyp/Workbench/issues/422
+* [x] `Tooltip` https://github.com/sonnyp/Workbench/issues/422
 * [ ] `UriLauncher` https://github.com/sonnyp/Workbench/issues/390
 * [x] `Video`
 * [x] `Window`
