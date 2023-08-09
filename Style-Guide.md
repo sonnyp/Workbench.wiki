@@ -69,6 +69,7 @@ Use properties (eg `widget.sensitive`) over methods (eg `widget.set_sensitive`)
 ### General Formatting
 
 * Use 2-space indentation for all elements
+* `Gio._promisify()` should be directly below the `import` statements
 
 ### Logging
 
