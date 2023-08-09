@@ -53,7 +53,8 @@ Parent {
 
 # Programming
 
-Use properties (eg `widget.sensitive`) over methods (eg `widget.set_sensitive`)
+* Use construct-time properties, when possible
+* Use properties (eg `widget.sensitive`) over methods (eg `widget.set_sensitive`)
 
 ## JavaScript
 
