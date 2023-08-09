@@ -70,6 +70,10 @@ Use properties (eg `widget.sensitive`) over methods (eg `widget.set_sensitive`)
 
 * Use 2-space indentation for all elements
 
+### Logging
+
+* All errors should use `logError()`
+
 ## Vala
 
 Please see existing code, or ask. Add anything you learn here.
