@@ -4,7 +4,7 @@
 
 # GtkSoureView
 
-* [ ] SourceView https://github.com/sonnyp/Workbench/issues/383
+* [x] SourceView https://github.com/sonnyp/Workbench/issues/383
 
 # Libadwaita
 
@@ -87,26 +87,26 @@ Deprecated (or soon)
 
 # libportal
 
-* [ ] `access_camera` / `is_camera_present`
+* [x] `access_camera` / `is_camera_present`
 * [ ] ~`add_notification` / `remove_notification`~ possibly duplicate with `Gio.Notification`
-* [ ] `compose_email`
+* [x] `compose_email`
 * [ ] `create_remote_desktop_session`
-* [ ] `create_screencast_session`
-* [ ] `get_user_information`
-* [ ] `location_monitor`
-* [ ] `open_directory`
-* [ ] `open_file`
-* [ ] `open_uri`
-* [ ] `pick_color`
+* [x] `create_screencast_session`
+* [x] `get_user_information`
+* [x] `location_monitor`
+* [ ] ~`open_directory`~ Gtk FilDialog
+* [ ] ~`open_file`~ Gtk FileDialog
+* [ ] ~`open_uri`~ Gtk uri_launcher
+* [x] `pick_color`
 * [ ] `prepare_print` / `print_file`
 * [ ] ~`request_background`~
 * [ ] `save_file` / `save_files`
 * [ ] `session_inhibit` / `session_uninhibit`
 * [ ] `session_monitor`
 * [ ] `set_background_status`
-* [ ] `set_wallpaper`
+* [x] `set_wallpaper`
 * [ ] ~`spawn`~
-* [ ] `take_screenshot`
+* [x] `take_screenshot`
 * [ ] `trash_file`
 * [ ] ~`update_install` / `update_monitor`~
 
