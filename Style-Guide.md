@@ -32,6 +32,13 @@
 * Use double-quotes for strings (e.g. `"quoted"`)
 * Mark user-visible strings as translatable (e.g. `_("Example")`)
 
+### Object ids
+
+Prefix the object id with the name of the class.
+
+* KO: `next_button`
+* OK: `button_next`
+
 ### Child Widgets
 
 ```js
