@@ -81,7 +81,7 @@ Parent {
 
 ### Logging
 
-* All errors should use `logError()`
+* All errors should be caught using `console.error`
 
 ## Vala
 
