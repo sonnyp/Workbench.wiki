@@ -24,7 +24,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Center Box|✅|✅|✅|✅|
 |Checkboxes|✅|❌|✅|✅|
 |Clamp|✅|❌|❌|❌|
-|Color Dialog|✅|✅|❌|#725|
+|Color Dialog|✅|✅|❌|✅|
 |Color Picker|✅|✅|✅|#741|
 |Column View|✅|❌|❌|❌|
 |Custom Widget|✅|❌|❌|❌|
