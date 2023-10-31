@@ -20,7 +20,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |CSS Gradients|✅|❌|❌|[#724](https://github.com/sonnyp/Workbench/pull/724)|
 |Calendar|✅|❌|✅|✅|
 |Camera|✅|❌|❌|❌|
-|Carousel|✅|✅|❌|#719|
+|Carousel|✅|✅|❌|✅|
 |Center Box|✅|✅|✅|✅|
 |Checkboxes|✅|❌|✅|✅|
 |Clamp|✅|❌|❌|❌|
