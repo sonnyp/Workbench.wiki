@@ -4,7 +4,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Demo|JavaScript|Vala|Rust|Python|
 |:--------|:------------:|:-----:|:-----:|:--------:|
 |About Window|✅|✅|✅|✅|
-|Accessibility|✅|❌ [#758](https://github.com/sonnyp/Workbench/pull/758)|✅|❌|
+|Accessibility|✅|❌|✅|❌|
 |Account|✅|✅|✅|❌|
 |Action Bar|✅|❌|✅|❌|
 |Actions|✅|❌|❌|✅|
