@@ -23,7 +23,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Carousel|✅|✅|❌|✅|
 |Center Box|✅|✅|✅|✅|
 |Checkboxes|✅|❌|✅|✅|
-|Clamp|✅|❌|❌|❌|
+|Clamp|✅|❌|❌|#777|
 |Color Dialog|✅|✅|❌|✅|
 |Color Picker|✅|✅|✅|#741|
 |Column View|✅|❌|❌|❌|
