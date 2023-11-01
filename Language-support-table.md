@@ -12,7 +12,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Animation|✅|❌|❌|❌|
 |Audio|✅|✅|❌|❌|
 |Avatar|✅|❌|❌|✅|
-|Banner|✅|❌|✅|❌|
+|Banner|✅|❌|✅|#776|
 |Boxed Lists|✅|✅|✅|✅|
 |Box|✅|✅|❌|❌|
 |Breakpoints|✅|✅|✅|✅|
