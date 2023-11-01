@@ -74,7 +74,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Radio Buttons|✅|❌|✅|✅|
 |Revealer|✅|❌|❌|#748|
 |Save File|✅|❌|❌|❌|
-|Scale|✅|✅|❌|❌|
+|Scale|✅|✅|❌|#769|
 |Screencast|✅|❌|❌|❌|
 |Screenshot|✅|✅|❌|❌|
 |Scrolled Window|✅|❌|❌|❌|
