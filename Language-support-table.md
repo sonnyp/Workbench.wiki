@@ -79,7 +79,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Screenshot|✅|✅|❌|❌|
 |Scrolled Window|✅|❌|❌|❌|
 |Search|✅|❌|❌|#742|
-|Select Folder|✅|❌|❌|❌|
+|Select Folder|✅|❌|❌|#771|
 |Separator|✅|❌|✅|✅|
 |Session Monitor and Inhibit|✅|❌|❌|🚧|
 |Source View|✅|✅|❌|#757|
