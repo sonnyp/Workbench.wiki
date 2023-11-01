@@ -65,14 +65,14 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Overlay Split View|✅|❌|✅|❌|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
-|Picture|✅|✅|✅|❌|
+|Picture|✅|✅|✅|#767|
 |Platform Tools|✅|✅|✅|✅|
 |Popovers|✅|❌|✅|✅|
 |Power Profile Monitor|✅|❌|❌|❌|
-|Preferences Window|✅|✅|❌|❌|
+|Preferences Window|✅|✅|❌|#766|
 |Progress Bar|✅|❌|❌|❌|
 |Radio Buttons|✅|❌|✅|✅|
-|Revealer|✅|❌|❌|#748 |
+|Revealer|✅|❌|❌|#748|
 |Save File|✅|❌|❌|❌|
 |Scale|✅|✅|❌|❌|
 |Screencast|✅|❌|❌|❌|
