@@ -6,7 +6,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |About Window|✅|✅|✅|✅|
 |Accessibility|✅|❌|✅|❌|
 |Account|✅|✅|✅|❌|
-|Action Bar|✅|❌|✅|❌|
+|Action Bar|✅|❌|✅|#774|
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
 |Animation|✅|❌|❌|❌|
