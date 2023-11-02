@@ -9,9 +9,9 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Action Bar|✅|❌|✅|#774|
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
-|Animation|✅|❌|❌|❌|
+|Animation|✅|✅|❌|❌|
 |Audio|✅|✅|❌|❌|
-|Avatar|✅|❌|❌|✅|
+|Avatar|✅|#781|❌|✅|
 |Banner|✅|❌|✅|#776|
 |Boxed Lists|✅|✅|✅|✅|
 |Box|✅|✅|❌|❌|
@@ -47,22 +47,22 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Header Bar|✅|✅|✅|✅|
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|#747|
-|Launcher|✅|❌|✅|❌|
+|Launcher|✅|#765|✅|❌|
 |Level Bars|✅|❌|❌|❌|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|❌|
 |List View Widgets|✅|✅|❌|❌|
 |Location|✅|✅|❌|❌|
 |Map|✅|❌|✅|❌|
-|Memory Monitor|✅|❌|❌|#746 |
+|Memory Monitor|✅|#770|❌|#746 |
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|#751 |
 |Navigation Split View|✅|✅|✅|✅|
-|Navigation View|✅|❌|✅|❌|
+|Navigation View|✅|#768|✅|❌|
 |Network Monitor|✅|❌|❌|❌|
 |Notification|✅|✅|❌|❌|
 |Open File|✅|❌|❌|❌|
-|Overlay Split View|✅|❌|✅|❌|
+|Overlay Split View|✅|#780|✅|❌|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
 |Picture|✅|✅|✅|#767|
@@ -90,8 +90,8 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Status Page|✅|❌|#750|#754|
 |Styling with CSS|✅|❌|✅|✅|
 |Switch|✅|❌|✅|#753|
-|Tab View|✅|❌|✅|#737|
-|Text Colors|✅|❌|✅|#735|
+|Tab View|✅|#772|✅|#737|
+|Text Colors|✅|#778|✅|#735|
 |Text Fields|✅|✅|❌|#734|
 |Text View|✅|✅|❌|#733|
 |Toasts|✅|✅|❌|#732|
