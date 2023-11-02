@@ -61,7 +61,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Navigation View|✅|#768|✅|❌|
 |Network Monitor|✅|❌|❌|❌|
 |Notification|✅|✅|❌|❌|
-|Open File|✅|❌|❌|❌|
+|Open File|✅|#783|❌|❌|
 |Overlay Split View|✅|#780|✅|❌|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
