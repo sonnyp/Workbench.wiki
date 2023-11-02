@@ -58,11 +58,11 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|#751 |
 |Navigation Split View|✅|✅|✅|✅|
-|Navigation View|✅|#768|✅|❌|
+|Navigation View|✅|✅|✅|❌|
 |Network Monitor|✅|❌|❌|❌|
 |Notification|✅|✅|❌|❌|
 |Open File|✅|#783|❌|❌|
-|Overlay Split View|✅|#780|✅|❌|
+|Overlay Split View|✅|✅|✅|❌|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
 |Picture|✅|✅|✅|#767|
@@ -90,8 +90,8 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Status Page|✅|❌|#750|#754|
 |Styling with CSS|✅|❌|✅|✅|
 |Switch|✅|❌|✅|#753|
-|Tab View|✅|#772|✅|#737|
-|Text Colors|✅|#778|✅|#735|
+|Tab View|✅|✅|✅|#737|
+|Text Colors|✅|✅|✅|#735|
 |Text Fields|✅|✅|❌|#734|
 |Text View|✅|✅|❌|#733|
 |Toasts|✅|✅|❌|#732|
