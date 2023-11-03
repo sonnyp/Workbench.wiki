@@ -5,6 +5,8 @@ Testing
 
 * [ ] https://github.com/sonnyp/Workbench/pull/782
 
+test
+
 |Demo|JavaScript|Vala|Rust|Python|
 |:--------|:------------:|:-----:|:-----:|:--------:|
 |About Window|✅|✅|✅|✅|
