@@ -1,12 +1,6 @@
 Add new demos to the list when available.
 When working on language support for demo add 🚧 or pull request number if available. Replace it with check mark when merged.
 
-Testing
-
-* [ ] https://github.com/sonnyp/Workbench/pull/782
-
-test
-
 |Demo|JavaScript|Vala|Rust|Python|
 |:--------|:------------:|:-----:|:-----:|:--------:|
 |About Window|✅|✅|✅|✅|
