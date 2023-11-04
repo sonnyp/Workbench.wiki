@@ -11,7 +11,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Advanced Buttons|✅|✅|✅|✅|
 |Animation|✅|✅|❌|❌|
 |Audio|✅|✅|❌|❌|
-|Avatar|✅|#781|❌|✅|
+|Avatar|✅|✅|❌|✅|
 |Banner|✅|❌|✅|#776|
 |Boxed Lists|✅|✅|✅|✅|
 |Box|✅|✅|❌|❌|
@@ -47,21 +47,21 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Header Bar|✅|✅|✅|✅|
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|#747|
-|Launcher|✅|#765|✅|❌|
+|Launcher|✅|✅|✅|❌|
 |Level Bars|✅|❌|❌|❌|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|❌|
 |List View Widgets|✅|✅|❌|❌|
 |Location|✅|✅|❌|❌|
 |Map|✅|❌|✅|❌|
-|Memory Monitor|✅|#770|❌|#746 |
+|Memory Monitor|✅|✅|❌|#746 |
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|#751 |
 |Navigation Split View|✅|✅|✅|✅|
 |Navigation View|✅|✅|✅|❌|
 |Network Monitor|✅|❌|❌|❌|
 |Notification|✅|✅|❌|❌|
-|Open File|✅|#783|❌|❌|
+|Open File|✅|✅|❌|❌|
 |Overlay Split View|✅|✅|✅|❌|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
