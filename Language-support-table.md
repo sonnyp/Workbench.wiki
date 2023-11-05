@@ -18,7 +18,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Breakpoints|✅|✅|✅|✅|
 |Button|✅|✅|✅|✅|
 |CSS Gradients|✅|❌|❌|✅|
-|Calendar|✅|❌|✅|✅|
+|Calendar|✅|#790|✅|✅|
 |Camera|✅|❌|❌|❌|
 |Carousel|✅|✅|❌|✅|
 |Center Box|✅|✅|✅|✅|
@@ -43,7 +43,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Frame|✅|❌|❌|❌|
 |Grid|✅|❌|✅|❌|
 |HTTP Image|✅|✅|✅|❌|
-|HTTP Request|✅|❌|❌|❌|
+|HTTP Request|✅|🚧|❌|❌|
 |Header Bar|✅|✅|✅|✅|
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|#747|
@@ -101,7 +101,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Video|✅|✅|✅|#728|
 |View Switcher|✅|✅|✅|#726|
 |Wallpaper|✅|✅|✅|❌|
-|Web View|✅|❌|✅|❌|
+|Web View|✅|🚧|✅|❌|
 |WebSocket Client|✅|✅|❌|❌|
 |Welcome|✅|✅|✅|✅|
 |Window|✅|✅|✅|✅|
