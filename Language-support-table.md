@@ -46,7 +46,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |HTTP Request|✅|🚧|❌|❌|
 |Header Bar|✅|✅|✅|✅|
 |Image|✅|✅|✅|✅|
-|Label|✅|❌|❌|#747|
+|Label|✅|❌|❌|✅|
 |Launcher|✅|✅|✅|❌|
 |Level Bars|✅|❌|❌|❌|
 |Link Button|✅|❌|✅|✅|
