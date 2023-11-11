@@ -92,11 +92,11 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Switch|✅|❌|✅|#753|
 |Tab View|✅|✅|✅|#737|
 |Text Colors|✅|✅|✅|#735|
-|Text Fields|✅|✅|❌|#734|
+|Text Fields|✅|✅|❌|✅|
 |Text View|✅|✅|❌|#733|
 |Toasts|✅|✅|❌|#732|
 |Toggle Button|✅|❌|✅|✅|
-|Toolbar View|✅|❌|❌|#730|
+|Toolbar View|✅|❌|❌|✅|
 |Tooltip|✅|❌|❌|✅|
 |Video|✅|✅|✅|✅|
 |View Switcher|✅|✅|✅|#726|
