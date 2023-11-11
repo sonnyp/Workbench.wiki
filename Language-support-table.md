@@ -38,7 +38,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Emoji Chooser|✅|❌|✅|✅|
 |Event Controllers|✅|✅|❌|❌|
 |File Monitor|✅|❌|❌|❌|
-|Flow Box|✅|✅|✅|#744|
+|Flow Box|✅|✅|✅|✅|
 |Font Dialog|✅|❌|❌|❌|
 |Frame|✅|❌|❌|❌|
 |Grid|✅|❌|✅|❌|
@@ -61,7 +61,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Navigation View|✅|✅|✅|❌|
 |Network Monitor|✅|❌|❌|❌|
 |Notification|✅|✅|❌|❌|
-|Open File|✅|✅|❌|❌|
+|Open File|✅|✅|❌|✅|
 |Overlay Split View|✅|✅|✅|❌|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
@@ -72,7 +72,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Preferences Window|✅|✅|❌|#766|
 |Progress Bar|✅|❌|❌|❌|
 |Radio Buttons|✅|❌|✅|✅|
-|Revealer|✅|❌|❌|#748|
+|Revealer|✅|❌|❌|✅|
 |Save File|✅|❌|❌|#775|
 |Scale|✅|✅|❌|#769|
 |Screencast|✅|❌|❌|❌|
