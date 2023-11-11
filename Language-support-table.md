@@ -86,7 +86,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Spell Checker|✅|❌|❌| #758|
 |Spin Button|✅|❌|✅|#756|
 |Spinner|✅|✅|✅|✅|
-|Stack|✅|✅|❌|#755|
+|Stack|✅|✅|❌|✅|
 |Status Page|✅|❌|#750|#754|
 |Styling with CSS|✅|❌|✅|✅|
 |Switch|✅|❌|✅|✅|
