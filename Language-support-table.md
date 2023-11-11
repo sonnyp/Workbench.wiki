@@ -90,10 +90,10 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Status Page|✅|❌|#750|#754|
 |Styling with CSS|✅|❌|✅|✅|
 |Switch|✅|❌|✅|#753|
-|Tab View|✅|✅|✅|#737|
+|Tab View|✅|✅|✅|✅|
 |Text Colors|✅|✅|✅|#735|
 |Text Fields|✅|✅|❌|✅|
-|Text View|✅|✅|❌|#733|
+|Text View|✅|✅|❌|✅|
 |Toasts|✅|✅|❌|#732|
 |Toggle Button|✅|❌|✅|✅|
 |Toolbar View|✅|❌|❌|✅|
