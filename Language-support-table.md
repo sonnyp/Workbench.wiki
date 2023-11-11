@@ -89,7 +89,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Stack|✅|✅|❌|#755|
 |Status Page|✅|❌|#750|#754|
 |Styling with CSS|✅|❌|✅|✅|
-|Switch|✅|❌|✅|#753|
+|Switch|✅|❌|✅|✅|
 |Tab View|✅|✅|✅|✅|
 |Text Colors|✅|✅|✅|✅|
 |Text Fields|✅|✅|❌|✅|
