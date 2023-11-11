@@ -98,7 +98,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Toggle Button|✅|❌|✅|✅|
 |Toolbar View|✅|❌|❌|#730|
 |Tooltip|✅|❌|❌|✅|
-|Video|✅|✅|✅|#728|
+|Video|✅|✅|✅|✅|
 |View Switcher|✅|✅|✅|#726|
 |Wallpaper|✅|✅|✅|❌|
 |Web View|✅|🚧|✅|❌|
