@@ -78,7 +78,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Screencast|✅|❌|❌|❌|
 |Screenshot|✅|✅|❌|❌|
 |Scrolled Window|✅|❌|❌|❌|
-|Search|✅|❌|❌|#742|
+|Search|✅|❌|❌|✅|
 |Select Folder|✅|❌|❌|#771|
 |Separator|✅|❌|✅|✅|
 |Session Monitor and Inhibit|✅|❌|❌|🚧|
@@ -91,7 +91,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Styling with CSS|✅|❌|✅|✅|
 |Switch|✅|❌|✅|#753|
 |Tab View|✅|✅|✅|✅|
-|Text Colors|✅|✅|✅|#735|
+|Text Colors|✅|✅|✅|✅|
 |Text Fields|✅|✅|❌|✅|
 |Text View|✅|✅|❌|✅|
 |Toasts|✅|✅|❌|#732|
