@@ -25,10 +25,10 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Checkboxes|✅|❌|✅|✅|
 |Clamp|✅|❌|❌|#777|
 |Color Dialog|✅|✅|❌|✅|
-|Color Picker|✅|✅|✅|#741|
+|Color Picker|✅|✅|✅|✅|
 |Column View|✅|#789|❌|❌|
 |Custom Widget|✅|❌|❌|❌|
-|Dialogs|✅|✅|❌|#743|
+|Dialogs|✅|✅|❌|✅|
 |Drag and Drop|✅|✅|❌|❌|
 |Drawing Area|✅|❌|✅|❌|
 |Drop Down|✅|✅|❌|❌|
