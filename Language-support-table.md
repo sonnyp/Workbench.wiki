@@ -56,7 +56,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Map|✅|❌|✅|❌|
 |Memory Monitor|✅|✅|❌|#746 |
 |Menu Button|✅|❌|✅|✅|
-|Menu|✅|❌|❌|#751 |
+|Menu|✅|❌|❌|✅|
 |Navigation Split View|✅|✅|✅|✅|
 |Navigation View|✅|✅|✅|❌|
 |Network Monitor|✅|❌|❌|❌|
