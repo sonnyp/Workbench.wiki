@@ -65,7 +65,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Overlay Split View|✅|✅|✅|❌|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
-|Picture|✅|✅|✅|#767|
+|Picture|✅|✅|✅|✅|
 |Platform Tools|✅|✅|✅|✅|
 |Popovers|✅|❌|✅|✅|
 |Power Profile Monitor|✅|❌|❌|782|
