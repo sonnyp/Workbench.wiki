@@ -69,7 +69,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Platform Tools|✅|✅|✅|✅|
 |Popovers|✅|❌|✅|✅|
 |Power Profile Monitor|✅|❌|❌|782|
-|Preferences Window|✅|✅|❌|#766|
+|Preferences Window|✅|✅|❌|✅|
 |Progress Bar|✅|❌|❌|❌|
 |Radio Buttons|✅|❌|✅|✅|
 |Revealer|✅|❌|❌|✅|
