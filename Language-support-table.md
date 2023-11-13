@@ -12,7 +12,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Animation|✅|✅|❌|❌|
 |Audio|✅|✅|❌|❌|
 |Avatar|✅|✅|❌|✅|
-|Banner|✅|❌|✅|#776|
+|Banner|✅|❌|✅|✅|
 |Boxed Lists|✅|✅|✅|✅|
 |Box|✅|✅|❌|❌|
 |Breakpoints|✅|✅|✅|✅|
@@ -23,7 +23,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Carousel|✅|✅|❌|✅|
 |Center Box|✅|✅|✅|✅|
 |Checkboxes|✅|❌|✅|✅|
-|Clamp|✅|❌|❌|#777|
+|Clamp|✅|❌|❌|✅|
 |Color Dialog|✅|✅|❌|✅|
 |Color Picker|✅|✅|✅|✅|
 |Column View|✅|#789|❌|❌|
