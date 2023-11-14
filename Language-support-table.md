@@ -74,16 +74,16 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Radio Buttons|✅|❌|✅|✅|
 |Revealer|✅|❌|❌|✅|
 |Save File|✅|❌|❌|✅|
-|Scale|✅|✅|❌|#769|
+|Scale|✅|✅|❌|✅|
 |Screencast|✅|❌|❌|❌|
 |Screenshot|✅|✅|❌|❌|
 |Scrolled Window|✅|❌|❌|❌|
 |Search|✅|❌|❌|✅|
-|Select Folder|✅|❌|❌|#771|
+|Select Folder|✅|❌|❌|✅|
 |Separator|✅|❌|✅|✅|
 |Session Monitor and Inhibit|✅|❌|❌|🚧|
 |Source View|✅|✅|❌|✅|
-|Spell Checker|✅|❌|❌| #758|
+|Spell Checker|✅|❌|❌|✅|
 |Spin Button|✅|❌|✅|✅|
 |Spinner|✅|✅|✅|✅|
 |Stack|✅|✅|❌|✅|
