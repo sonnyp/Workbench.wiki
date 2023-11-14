@@ -73,7 +73,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Progress Bar|✅|❌|❌|❌|
 |Radio Buttons|✅|❌|✅|✅|
 |Revealer|✅|❌|❌|✅|
-|Save File|✅|❌|❌|#775|
+|Save File|✅|❌|❌|✅|
 |Scale|✅|✅|❌|#769|
 |Screencast|✅|❌|❌|❌|
 |Screenshot|✅|✅|❌|❌|
