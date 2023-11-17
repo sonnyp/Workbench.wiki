@@ -34,7 +34,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Drop Down|✅|✅|❌|❌|
 |Drop Zone|✅|✅|❌|❌|
 |Editable Label|✅|✅|✅|✅|
-|Email|✅|✅|✅|❌|
+|Email|✅|✅|✅|#816|
 |Emoji Chooser|✅|❌|✅|✅|
 |Event Controllers|✅|✅|❌|❌|
 |File Monitor|✅|❌|❌|❌|
