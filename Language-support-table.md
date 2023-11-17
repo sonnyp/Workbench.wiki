@@ -54,7 +54,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |List View Widgets|✅|✅|❌|❌|
 |Location|✅|✅|❌|❌|
 |Map|✅|❌|✅|❌|
-|Memory Monitor|✅|✅|❌|#746 |
+|Memory Monitor|✅|✅|❌|#746|
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|✅|
 |Navigation Split View|✅|✅|✅|✅|
@@ -62,13 +62,13 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Network Monitor|✅|❌|❌|❌|
 |Notification|✅|✅|❌|❌|
 |Open File|✅|✅|❌|✅|
-|Overlay Split View|✅|✅|✅|❌|
+|Overlay Split View|✅|✅|✅|#815|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
 |Picture|✅|✅|✅|✅|
 |Platform Tools|✅|✅|✅|✅|
 |Popovers|✅|❌|✅|✅|
-|Power Profile Monitor|✅|❌|❌|782|
+|Power Profile Monitor|✅|❌|❌|#782|
 |Preferences Window|✅|✅|❌|✅|
 |Progress Bar|✅|❌|❌|❌|
 |Radio Buttons|✅|❌|✅|✅|
