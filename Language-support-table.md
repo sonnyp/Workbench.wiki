@@ -100,7 +100,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Tooltip|✅|❌|❌|✅|
 |Video|✅|✅|✅|✅|
 |View Switcher|✅|✅|✅|#726|
-|Wallpaper|✅|✅|✅|❌|
+|Wallpaper|✅|✅|✅|#814|
 |Web View|✅|🚧|✅|❌|
 |WebSocket Client|✅|✅|❌|❌|
 |Welcome|✅|✅|✅|✅|
