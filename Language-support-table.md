@@ -5,7 +5,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |:--------|:------------:|:-----:|:-----:|:--------:|
 |About Window|✅|✅|✅|✅|
 |Accessibility|✅|❌|✅|❌|
-|Account|✅|✅|✅|❌|
+|Account|✅|✅|✅|#817|
 |Action Bar|✅|❌|✅|✅|
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
