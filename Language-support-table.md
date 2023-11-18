@@ -48,7 +48,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|✅|
 |Launcher|✅|✅|✅|❌|
-|Level Bars|✅|❌|❌|❌|
+|Level Bars|✅|❌|❌|#819|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|❌|
 |List View Widgets|✅|✅|❌|❌|
