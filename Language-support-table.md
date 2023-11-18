@@ -5,7 +5,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |:--------|:------------:|:-----:|:-----:|:--------:|
 |About Window|✅|✅|✅|✅|
 |Accessibility|✅|❌|✅|#818|
-|Account|✅|✅|✅|#817|
+|Account|✅|✅|✅|✅|
 |Action Bar|✅|❌|✅|✅|
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
@@ -34,7 +34,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Drop Down|✅|✅|❌|❌|
 |Drop Zone|✅|✅|❌|❌|
 |Editable Label|✅|✅|✅|✅|
-|Email|✅|✅|✅|#816|
+|Email|✅|✅|✅|✅|
 |Emoji Chooser|✅|❌|✅|✅|
 |Event Controllers|✅|✅|❌|❌|
 |File Monitor|✅|❌|❌|❌|
@@ -62,7 +62,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Network Monitor|✅|❌|❌|❌|
 |Notification|✅|✅|❌|❌|
 |Open File|✅|✅|❌|✅|
-|Overlay Split View|✅|✅|✅|#815|
+|Overlay Split View|✅|✅|✅|✅|
 |Overlay|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
 |Picture|✅|✅|✅|✅|
@@ -100,7 +100,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Tooltip|✅|❌|❌|✅|
 |Video|✅|✅|✅|✅|
 |View Switcher|✅|✅|✅|#726|
-|Wallpaper|✅|✅|✅|#814|
+|Wallpaper|✅|✅|✅|✅|
 |Web View|✅|🚧|✅|❌|
 |WebSocket Client|✅|✅|❌|❌|
 |Welcome|✅|✅|✅|✅|
