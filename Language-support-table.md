@@ -26,8 +26,8 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Clamp|✅|❌|❌|✅|
 |Color Dialog|✅|✅|❌|✅|
 |Color Picker|✅|✅|✅|✅|
-|Column View|✅|#789|❌|❌|
-|Custom Widget|✅|❌|❌|❌|
+|Column View|✅|#789|❌|🚧|
+|Custom Widget|✅|#823|#823|#823|
 |Dialogs|✅|✅|❌|✅|
 |Drag and Drop|✅|✅|❌|❌|
 |Drawing Area|✅|❌|✅|❌|
@@ -51,7 +51,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Level Bars|✅|❌|❌|#819|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|❌|
-|List View Widgets|✅|✅|❌|❌|
+|List View Widgets|✅|✅|❌|🚧|
 |Location|✅|✅|❌|❌|
 |Map|✅|❌|✅|❌|
 |Memory Monitor|✅|✅|❌|#746|
