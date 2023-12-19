@@ -27,6 +27,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Color Dialog|✅|✅|❌|✅|
 |Color Picker|✅|✅|✅|✅|
 |Column View|✅|#789|❌|#824|
+|Context Menu|✅|✅|✅|#33|
 |Custom Widget|✅|#823|#823|#823|
 |Dialogs|✅|✅|❌|✅|
 |Drag and Drop|✅|✅|❌|❌|
