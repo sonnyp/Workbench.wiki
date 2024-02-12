@@ -14,7 +14,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Avatar|✅|✅|❌|✅|
 |Banner|✅|❌|✅|✅|
 |Boxed Lists|✅|✅|✅|✅|
-|Box|✅|✅|❌|❌|
+|Box|✅|✅|❌|✅|
 |Breakpoints|✅|✅|✅|✅|
 |Button|✅|✅|✅|✅|
 |CSS Gradients|✅|❌|❌|✅|
@@ -27,24 +27,24 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Color Dialog|✅|✅|❌|✅|
 |Color Picker|✅|✅|✅|✅|
 |Column View|✅|#789|❌|#824|
-|Context Menu|✅|✅|✅|#33|
+|Context Menu|✅|✅|✅|✅|
 |Custom Widget|✅|#823|#823|#823|
 |Dialogs|✅|✅|❌|✅|
-|Drag and Drop|✅|✅|❌|❌|
+|Drag and Drop|✅|✅|❌|✅|
 |Drawing Area|✅|❌|✅|❌|
 |Drop Down|✅|✅|❌|❌|
-|Drop Zone|✅|✅|❌|❌|
+|Drop Zone|✅|✅|❌|✅|
 |Editable Label|✅|✅|✅|✅|
 |Email|✅|✅|✅|✅|
 |Emoji Chooser|✅|❌|✅|✅|
-|Event Controllers|✅|✅|❌|❌|
+|Event Controllers|✅|✅|❌|✅|
 |File Monitor|✅|❌|❌|❌|
 |Flow Box|✅|✅|✅|✅|
 |Font Dialog|✅|❌|❌|❌|
-|Frame|✅|❌|❌|❌|
-|Grid|✅|❌|✅|❌|
-|HTTP Image|✅|✅|✅|❌|
-|HTTP Request|✅|🚧|❌|❌|
+|Frame|✅|❌|❌|✅|
+|Grid|✅|❌|✅|✅|
+|HTTP Image|✅|✅|✅|✅|
+|HTTP Request|✅|🚧|❌|✅|
 |Header Bar|✅|✅|✅|✅|
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|✅|
@@ -77,8 +77,8 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Save File|✅|❌|❌|✅|
 |Scale|✅|✅|❌|✅|
 |Screencast|✅|❌|❌|❌|
-|Screenshot|✅|✅|❌|❌|
-|Scrolled Window|✅|❌|❌|❌|
+|Screenshot|✅|✅|❌|✅|
+|Scrolled Window|✅|❌|❌|✅|
 |Search|✅|❌|❌|✅|
 |Select Folder|✅|❌|❌|✅|
 |Separator|✅|❌|✅|✅|
@@ -102,7 +102,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Video|✅|✅|✅|✅|
 |View Switcher|✅|✅|✅|#726|
 |Wallpaper|✅|✅|✅|✅|
-|Web View|✅|🚧|✅|❌|
-|WebSocket Client|✅|✅|❌|❌|
+|Web View|✅|🚧|✅|✅|
+|WebSocket Client|✅|✅|❌|#73|
 |Welcome|✅|✅|✅|✅|
 |Window|✅|✅|✅|✅|
