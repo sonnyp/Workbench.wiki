@@ -9,7 +9,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Action Bar|✅|❌|✅|✅|
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
-|Animation|✅|✅|❌|❌|
+|Animation|✅|✅|❌|#29|
 |Audio|✅|✅|❌|❌|
 |Avatar|✅|✅|❌|✅|
 |Banner|✅|❌|✅|✅|
@@ -26,7 +26,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Clamp|✅|❌|❌|✅|
 |Color Dialog|✅|✅|❌|✅|
 |Color Picker|✅|✅|✅|✅|
-|Column View|✅|#789|❌|#824|
+|Column View|✅|#789|❌|✅|
 |Context Menu|✅|✅|✅|✅|
 |Custom Widget|✅|#823|#823|#823|
 |Dialogs|✅|✅|❌|✅|
@@ -40,7 +40,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Event Controllers|✅|✅|❌|✅|
 |File Monitor|✅|❌|❌|❌|
 |Flow Box|✅|✅|✅|✅|
-|Font Dialog|✅|❌|❌|❌|
+|Font Dialog|✅|❌|❌|✅|
 |Frame|✅|❌|❌|✅|
 |Grid|✅|❌|✅|✅|
 |HTTP Image|✅|✅|✅|✅|
@@ -49,13 +49,13 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|✅|
 |Launcher|✅|✅|✅|❌|
-|Level Bars|✅|❌|❌|#819|
+|Level Bars|✅|❌|❌|✅|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|❌|
 |List View Widgets|✅|✅|❌|🚧|
 |Location|✅|✅|❌|❌|
 |Map|✅|❌|✅|❌|
-|Memory Monitor|✅|✅|❌|#746|
+|Memory Monitor|✅|✅|❌|✅|
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|✅|
 |Navigation Split View|✅|✅|✅|✅|
@@ -69,7 +69,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Picture|✅|✅|✅|✅|
 |Platform Tools|✅|✅|✅|✅|
 |Popovers|✅|❌|✅|✅|
-|Power Profile Monitor|✅|❌|❌|#782|
+|Power Profile Monitor|✅|❌|❌|✅|
 |Preferences Window|✅|✅|❌|✅|
 |Progress Bar|✅|❌|❌|❌|
 |Radio Buttons|✅|❌|✅|✅|
@@ -88,7 +88,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Spin Button|✅|❌|✅|✅|
 |Spinner|✅|✅|✅|✅|
 |Stack|✅|✅|❌|✅|
-|Status Page|✅|❌|#750|#754|
+|Status Page|✅|❌|#750|✅|
 |Styling with CSS|✅|❌|✅|✅|
 |Switch|✅|❌|✅|✅|
 |Tab View|✅|✅|✅|✅|
