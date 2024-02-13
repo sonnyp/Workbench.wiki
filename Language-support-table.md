@@ -54,7 +54,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |List Model|✅|✅|❌|❌|
 |List View Widgets|✅|✅|❌|🚧|
 |Location|✅|✅|❌|#89|
-|Map|✅|❌|✅|❌|
+|Map|✅|❌|✅|#94|
 |Memory Monitor|✅|✅|❌|✅|
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|✅|
