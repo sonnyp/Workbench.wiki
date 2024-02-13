@@ -31,7 +31,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Custom Widget|✅|#823|#823|#823|
 |Dialogs|✅|✅|❌|✅|
 |Drag and Drop|✅|✅|❌|✅|
-|Drawing Area|✅|❌|✅|❌|
+|Drawing Area|✅|❌|✅|#92|
 |Drop Down|✅|✅|❌|❌|
 |Drop Zone|✅|✅|❌|✅|
 |Editable Label|✅|✅|✅|✅|
