@@ -32,7 +32,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Dialogs|✅|✅|❌|✅|
 |Drag and Drop|✅|✅|❌|✅|
 |Drawing Area|✅|❌|✅|#92|
-|Drop Down|✅|✅|❌|❌|
+|Drop Down|✅|✅|❌|#98|
 |Drop Zone|✅|✅|❌|✅|
 |Editable Label|✅|✅|✅|✅|
 |Email|✅|✅|✅|✅|
@@ -51,7 +51,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Launcher|✅|✅|✅|#93|
 |Level Bars|✅|❌|❌|✅|
 |Link Button|✅|❌|✅|✅|
-|List Model|✅|✅|❌|❌|
+|List Model|✅|✅|❌|#97|
 |List View Widgets|✅|✅|❌|#826|
 |Location|✅|✅|❌|#89|
 |Map|✅|❌|✅|#94|
