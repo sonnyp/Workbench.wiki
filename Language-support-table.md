@@ -19,7 +19,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Button|✅|✅|✅|✅|
 |CSS Gradients|✅|❌|❌|✅|
 |Calendar|✅|#790|✅|✅|
-|Camera|✅|❌|❌|❌|
+|Camera|✅|❌|❌|#91|
 |Carousel|✅|✅|❌|✅|
 |Center Box|✅|✅|✅|✅|
 |Checkboxes|✅|❌|✅|✅|
@@ -38,7 +38,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Email|✅|✅|✅|✅|
 |Emoji Chooser|✅|❌|✅|✅|
 |Event Controllers|✅|✅|❌|✅|
-|File Monitor|✅|❌|❌|❌|
+|File Monitor|✅|❌|❌|#90|
 |Flow Box|✅|✅|✅|✅|
 |Font Dialog|✅|❌|❌|✅|
 |Frame|✅|❌|❌|✅|
@@ -53,14 +53,14 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|❌|
 |List View Widgets|✅|✅|❌|🚧|
-|Location|✅|✅|❌|❌|
+|Location|✅|✅|❌|#89|
 |Map|✅|❌|✅|❌|
 |Memory Monitor|✅|✅|❌|✅|
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|✅|
 |Navigation Split View|✅|✅|✅|✅|
-|Navigation View|✅|✅|✅|❌|
-|Network Monitor|✅|❌|❌|❌|
+|Navigation View|✅|✅|✅|#87|
+|Network Monitor|✅|❌|❌|#86|
 |Notification|✅|✅|❌|❌|
 |Open File|✅|✅|❌|✅|
 |Overlay Split View|✅|✅|✅|✅|
@@ -71,7 +71,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Popovers|✅|❌|✅|✅|
 |Power Profile Monitor|✅|❌|❌|✅|
 |Preferences Window|✅|✅|❌|✅|
-|Progress Bar|✅|❌|❌|❌|
+|Progress Bar|✅|❌|❌|#85|
 |Radio Buttons|✅|❌|✅|✅|
 |Revealer|✅|❌|❌|✅|
 |Save File|✅|❌|❌|✅|
