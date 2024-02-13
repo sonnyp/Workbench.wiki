@@ -10,7 +10,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
 |Animation|✅|✅|❌|#29|
-|Audio|✅|✅|❌|❌|
+|Audio|✅|✅|❌|#95|
 |Avatar|✅|✅|❌|✅|
 |Banner|✅|❌|✅|✅|
 |Boxed Lists|✅|✅|✅|✅|
@@ -52,7 +52,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Level Bars|✅|❌|❌|✅|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|❌|
-|List View Widgets|✅|✅|❌|🚧|
+|List View Widgets|✅|✅|❌|#826|
 |Location|✅|✅|❌|#89|
 |Map|✅|❌|✅|#94|
 |Memory Monitor|✅|✅|❌|✅|
