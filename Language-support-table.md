@@ -82,7 +82,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Search|✅|❌|❌|✅|
 |Select Folder|✅|❌|❌|✅|
 |Separator|✅|❌|✅|✅|
-|Session Monitor and Inhibit|✅|❌|❌|🚧|
+|Session Monitor and Inhibit|✅|❌|❌|#100|
 |Source View|✅|✅|❌|✅|
 |Spell Checker|✅|❌|❌|✅|
 |Spin Button|✅|❌|✅|✅|
