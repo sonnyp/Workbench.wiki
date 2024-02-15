@@ -10,7 +10,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
 |Animation|✅|✅|❌|#29|
-|Audio|✅|✅|❌|#95|
+|Audio|✅|✅|❌|✅|
 |Avatar|✅|✅|❌|✅|
 |Banner|✅|❌|✅|✅|
 |Boxed Lists|✅|✅|✅|✅|
@@ -48,19 +48,19 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Header Bar|✅|✅|✅|✅|
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|✅|
-|Launcher|✅|✅|✅|#93|
+|Launcher|✅|✅|✅|✅|
 |Level Bars|✅|❌|❌|✅|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|#97|
 |List View Widgets|✅|✅|❌|#826|
 |Location|✅|✅|❌|#89|
-|Map|✅|❌|✅|#94|
+|Map|✅|❌|✅|✅|
 |Memory Monitor|✅|✅|❌|✅|
 |Menu Button|✅|❌|✅|✅|
 |Menu|✅|❌|❌|✅|
 |Navigation Split View|✅|✅|✅|✅|
-|Navigation View|✅|✅|✅|#87|
-|Network Monitor|✅|❌|❌|#86|
+|Navigation View|✅|✅|✅|✅|
+|Network Monitor|✅|❌|❌|✅|
 |Notification|✅|✅|❌|❌|
 |Open File|✅|✅|❌|✅|
 |Overlay Split View|✅|✅|✅|✅|
