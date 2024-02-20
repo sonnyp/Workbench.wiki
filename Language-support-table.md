@@ -71,12 +71,12 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Popovers|✅|❌|✅|✅|
 |Power Profile Monitor|✅|❌|❌|✅|
 |Preferences Window|✅|✅|❌|✅|
-|Progress Bar|✅|❌|❌|#85|
+|Progress Bar|✅|❌|❌|✅|
 |Radio Buttons|✅|❌|✅|✅|
 |Revealer|✅|❌|❌|✅|
 |Save File|✅|❌|❌|✅|
 |Scale|✅|✅|❌|✅|
-|Screencast|✅|❌|❌|#84|
+|Screencast|✅|❌|❌|✅|
 |Screenshot|✅|✅|❌|✅|
 |Scrolled Window|✅|❌|❌|✅|
 |Search|✅|❌|❌|✅|
@@ -103,6 +103,6 @@ When working on language support for demo add 🚧 or pull request number if ava
 |View Switcher|✅|✅|✅|#726|
 |Wallpaper|✅|✅|✅|✅|
 |Web View|✅|🚧|✅|✅|
-|WebSocket Client|✅|✅|❌|#73|
+|WebSocket Client|✅|✅|❌|✅|
 |Welcome|✅|✅|✅|✅|
 |Window|✅|✅|✅|✅|
