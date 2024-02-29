@@ -19,7 +19,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Button|✅|✅|✅|✅|
 |CSS Gradients|✅|❌|❌|✅|
 |Calendar|✅|#790|✅|✅|
-|Camera|✅|❌|❌|#91|
+|Camera|✅|❌|❌|✅|
 |Carousel|✅|✅|❌|✅|
 |Center Box|✅|✅|✅|✅|
 |Checkboxes|✅|❌|✅|✅|
@@ -31,14 +31,14 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Custom Widget|✅|#823|#823|#823|
 |Dialogs|✅|✅|❌|✅|
 |Drag and Drop|✅|✅|❌|✅|
-|Drawing Area|✅|❌|✅|#92|
-|Drop Down|✅|✅|❌|#98|
+|Drawing Area|✅|❌|✅|✅|
+|Drop Down|✅|✅|❌|✅|
 |Drop Zone|✅|✅|❌|✅|
 |Editable Label|✅|✅|✅|✅|
 |Email|✅|✅|✅|✅|
 |Emoji Chooser|✅|❌|✅|✅|
 |Event Controllers|✅|✅|❌|✅|
-|File Monitor|✅|❌|❌|#90|
+|File Monitor|✅|❌|❌|✅|
 |Flow Box|✅|✅|✅|✅|
 |Font Dialog|✅|❌|❌|✅|
 |Frame|✅|❌|❌|✅|
@@ -51,9 +51,9 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Launcher|✅|✅|✅|✅|
 |Level Bars|✅|❌|❌|✅|
 |Link Button|✅|❌|✅|✅|
-|List Model|✅|✅|❌|#97|
+|List Model|✅|✅|❌|✅|
 |List View Widgets|✅|✅|❌|#826|
-|Location|✅|✅|❌|#89|
+|Location|✅|✅|❌|✅|
 |Map|✅|❌|✅|✅|
 |Memory Monitor|✅|✅|❌|✅|
 |Menu Button|✅|❌|✅|✅|
@@ -82,7 +82,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Search|✅|❌|❌|✅|
 |Select Folder|✅|❌|❌|✅|
 |Separator|✅|❌|✅|✅|
-|Session Monitor and Inhibit|✅|❌|❌|#100|
+|Session Monitor and Inhibit|✅|❌|❌|✅|
 |Source View|✅|✅|❌|✅|
 |Spell Checker|✅|❌|❌|✅|
 |Spin Button|✅|❌|✅|✅|
@@ -100,7 +100,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Toolbar View|✅|❌|❌|✅|
 |Tooltip|✅|❌|❌|✅|
 |Video|✅|✅|✅|✅|
-|View Switcher|✅|✅|✅|#726|
+|View Switcher|✅|✅|✅|✅|
 |Wallpaper|✅|✅|✅|✅|
 |Web View|✅|🚧|✅|✅|
 |WebSocket Client|✅|✅|❌|✅|
