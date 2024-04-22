@@ -9,7 +9,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Action Bar|✅|❌|✅|✅|
 |Actions|✅|❌|❌|✅|
 |Advanced Buttons|✅|✅|✅|✅|
-|Animation|✅|✅|❌|#29|
+|Animation|✅|✅|❌|✅|
 |Audio|✅|✅|❌|✅|
 |Avatar|✅|✅|❌|✅|
 |Banner|✅|❌|✅|✅|
@@ -83,6 +83,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Select Folder|✅|❌|❌|✅|
 |Separator|✅|❌|✅|✅|
 |Session Monitor and Inhibit|✅|❌|❌|✅|
+|Snapshot|✅|❌|❌|✅|
 |Source View|✅|✅|❌|✅|
 |Spell Checker|✅|❌|❌|✅|
 |Spin Button|✅|❌|✅|✅|
