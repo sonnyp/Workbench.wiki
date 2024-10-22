@@ -52,7 +52,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Level Bars|✅|❌|❌|✅|
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|✅|
-|List View Widgets|✅|✅|❌|#826|
+|List View|✅|✅|❌|✅|
 |Location|✅|✅|❌|✅|
 |Map|✅|❌|✅|✅|
 |Memory Monitor|✅|✅|❌|✅|
