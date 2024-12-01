@@ -3,7 +3,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 
 |Demo|JavaScript|Vala|Rust|Python|
 |:--------|:------------:|:-----:|:-----:|:--------:|
-|About Window|✅|✅|✅|✅|
+|About Dialog|✅|✅|✅|✅|
 |Accessibility|✅|❌|✅|✅|
 |Account|✅|✅|✅|✅|
 |Action Bar|✅|❌|✅|✅|
@@ -13,10 +13,11 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Audio|✅|✅|❌|✅|
 |Avatar|✅|✅|❌|✅|
 |Banner|✅|❌|✅|✅|
-|Boxed Lists|✅|✅|✅|✅|
+|Boxed Lists|✅|❌|❌|❌|
 |Box|✅|✅|❌|✅|
 |Breakpoints|✅|✅|✅|✅|
 |Button|✅|✅|✅|✅|
+|Button Row|✅|❌|❌|✅|
 |CSS Gradients|✅|❌|❌|✅|
 |Calendar|✅|#790|✅|✅|
 |Camera|✅|❌|❌|✅|
@@ -29,7 +30,9 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Column View|✅|#789|❌|✅|
 |Context Menu|✅|✅|✅|✅|
 |Custom Widget|✅|#823|#823|#823|
-|Dialogs|✅|✅|❌|✅|
+|CSS Gradients|✅|✅|❌|✅|
+|Database|✅|✅|❌|✅|
+|Dialog|✅|✅|❌|✅|
 |Drag and Drop|✅|✅|❌|✅|
 |Drawing Area|✅|❌|✅|✅|
 |Drop Down|✅|✅|❌|✅|
@@ -42,9 +45,12 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Flow Box|✅|✅|✅|✅|
 |Font Dialog|✅|❌|❌|✅|
 |Frame|✅|❌|❌|✅|
+|Gamepad|✅|❌|❌|✅|
 |Grid|✅|❌|✅|✅|
+|Grid View|✅|✅|❌|✅|
 |HTTP Image|✅|✅|✅|✅|
 |HTTP Request|✅|🚧|❌|✅|
+|HTTP Server|✅|✅|❌|✅|
 |Header Bar|✅|✅|✅|✅|
 |Image|✅|✅|✅|✅|
 |Label|✅|❌|❌|✅|
@@ -53,6 +59,8 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Link Button|✅|❌|✅|✅|
 |List Model|✅|✅|❌|✅|
 |List View|✅|✅|❌|✅|
+|List View with a Tree|✅|❌|❌|✅|
+|List View with Sections|✅|❌|❌|✅|
 |Location|✅|✅|❌|✅|
 |Map|✅|❌|✅|✅|
 |Memory Monitor|✅|✅|❌|✅|
@@ -63,14 +71,14 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Network Monitor|✅|❌|❌|✅|
 |Notification|✅|✅|❌|❌|
 |Open File|✅|✅|❌|✅|
-|Overlay Split View|✅|✅|✅|✅|
 |Overlay|✅|✅|✅|✅|
+|Overlay Split View|✅|✅|✅|✅|
 |Pango Markup|✅|✅|✅|✅|
 |Picture|✅|✅|✅|✅|
 |Platform Tools|✅|✅|✅|✅|
 |Popovers|✅|❌|✅|✅|
 |Power Profile Monitor|✅|❌|❌|✅|
-|Preferences Window|✅|✅|❌|✅|
+|Preferences Dialog|✅|✅|❌|✅|
 |Progress Bar|✅|❌|❌|✅|
 |Radio Buttons|✅|❌|✅|✅|
 |Revealer|✅|❌|❌|✅|
@@ -89,7 +97,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Spin Button|✅|❌|✅|✅|
 |Spinner|✅|✅|✅|✅|
 |Stack|✅|✅|❌|✅|
-|Status Page|✅|❌|#750|✅|
+|Status Page|✅|✅|✅|✅|
 |Styling with CSS|✅|❌|✅|✅|
 |Switch|✅|❌|✅|✅|
 |Tab View|✅|✅|✅|✅|
@@ -103,7 +111,7 @@ When working on language support for demo add 🚧 or pull request number if ava
 |Video|✅|✅|✅|✅|
 |View Switcher|✅|✅|✅|✅|
 |Wallpaper|✅|✅|✅|✅|
-|Web View|✅|🚧|✅|✅|
 |WebSocket Client|✅|✅|❌|✅|
+|Web View|✅|🚧|✅|✅|
 |Welcome|✅|✅|✅|✅|
 |Window|✅|✅|✅|✅|
